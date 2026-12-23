@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please credit it as below."
+type: software
+title: "Spidertronic"
+abstract: "A four-legged walking robot with a custom circuit board, controlled from a phone over Wi-Fi. The body and walking patterns are adapted from Sesame Robot by Dorian Borian."
+authors:
+  - family-names: Nagiub
+    given-names: Mahmoud
+    alias: MahmoudNagiubX
+    affiliation: "Egyptian Chinese University"
+repository-code: "https://github.com/MahmoudNagiubX/Spidertronic"
+keywords:
+  - robotics
+  - quadruped
+  - esp32
+license: Apache-2.0
