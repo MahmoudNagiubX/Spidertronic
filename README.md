@@ -23,6 +23,13 @@ Spidertronic is a 3D-printed walking robot with eight servos, two in each leg. I
 - **Shows a face.** A small screen changes expression with what the robot is doing.
 - **Stops itself.** The servos switch off if the phone disconnects or a servo command fails.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/animated/drive-dark.svg" />
+    <img src="docs/animated/drive-light.svg" alt="A phone sends a drive command over Wi-Fi and the four-legged robot steps along." width="100%" />
+  </picture>
+</p>
+
 ## See it move
 
 <table>
@@ -173,13 +180,17 @@ A single-sided 39.85 × 65.2 mm board with through-hole parts, so it can be made
 > [!CAUTION]
 > The stop button releases the servos, so the robot can drop. If the page stops responding, use the power switch.
 
-### 4. Run the tests
+<details>
+<summary><b>Run the tests</b></summary>
+<br />
 
 The movement checks run on a computer, with no robot connected.
 
 ```bash
 g++ -std=c++17 firmware/tests/motion_test.cpp -o motion_test && ./motion_test
 ```
+
+</details>
 
 ## Status
 
