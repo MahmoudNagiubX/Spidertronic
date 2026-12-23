@@ -207,10 +207,6 @@ g++ -std=c++17 firmware/tests/motion_test.cpp -o motion_test && ./motion_test
 - **The stop button is software.** Only the power switch cuts the power.
 - **There are no separate print files yet.** Export each part from the Fusion file.
 
-## Credits
-
-The body and walking patterns are adapted from [Sesame Robot](https://github.com/dorianborian/sesame-robot) by Dorian Borian. The circuit board, web page, calibration and safety checks were made for this version. Both projects use the [Apache License 2.0](LICENSE), and [NOTICE](NOTICE) lists what changed.
-
 ---
 
 <p align="center">
