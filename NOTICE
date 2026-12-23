@@ -1,0 +1,17 @@
+Spidertronic
+
+This project includes work adapted from Sesame Robot by Dorian Borian
+https://github.com/dorianborian/sesame-robot
+Licensed under the Apache License, Version 2.0.
+
+What was adapted and changed:
+
+- firmware/Spidertronic/Motions.h
+  Pose angles come from firmware/movement-sequences.h. They were converted to
+  frame tables, the timing changed, and Worm given a smaller range.
+- hardware/cad/spidertronic-assembly.stl
+  Based on the Sesame Robot body. The body is enlarged by 20 mm, the lower legs
+  are 5 mm longer, and the cover, screen opening and battery area were changed.
+
+The circuit board, web page, calibration, motion smoothing and safety checks
+are new in this project.

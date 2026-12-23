@@ -1,0 +1,5 @@
+motion_test
+build/
+*-backups/
+*.kicad_prl
+fp-info-cache

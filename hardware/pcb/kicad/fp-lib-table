@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "Spidertronic_THT")(type "KiCad")(uri "${KIPRJMOD}/Spidertronic_THT.pretty")(options "")(descr "THT with 0.40 mm annular rings")))
