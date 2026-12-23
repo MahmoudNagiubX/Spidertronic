@@ -48,7 +48,7 @@ Spidertronic is a 3D-printed walking robot with eight servos, two in each leg. I
   </tr>
 </table>
 
-**[Watch the longer video](docs/media/spidertronic-demo.mp4)** (42 seconds, no sound). The robot is powered through a cable here.
+**[Download the longer video](https://github.com/MahmoudNagiubX/Spidertronic/raw/main/docs/media/spidertronic-demo.mp4)** (MP4, 7 MB, 42 seconds, no sound). The robot is powered through a cable here.
 
 ## 3D model
 
