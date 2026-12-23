@@ -9,9 +9,13 @@ What was adapted and changed:
 - firmware/Spidertronic/Motions.h
   Pose angles come from firmware/movement-sequences.h. They were converted to
   frame tables, the timing changed, and Worm given a smaller range.
-- hardware/cad/spidertronic-assembly.stl
+- hardware/cad/spidertronic.f3d and spidertronic-assembly.stl
   Based on the Sesame Robot body. The body is enlarged by 20 mm, the lower legs
   are 5 mm longer, and the cover, screen opening and battery area were changed.
+
+The CAD files also contain reference models of bought parts, such as the
+servos, screws, switch and battery. They are there to show fit only. They
+belong to their makers and are not covered by this project's license.
 
 The circuit board, web page, calibration, motion smoothing and safety checks
 are new in this project.

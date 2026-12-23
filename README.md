@@ -29,7 +29,7 @@ The body and the walking patterns are adapted from [Sesame Robot](https://github
     </td>
     <td align="center" width="38%">
       <img src="docs/images/cad.webp" alt="3D model of the robot standing, with a screen on its front" width="100%" /><br />
-      <sub><b>The body design in Fusion</b></sub>
+      <sub><b>CAD render of the body</b></sub>
     </td>
   </tr>
 </table>
@@ -69,7 +69,7 @@ The body and the walking patterns are adapted from [Sesame Robot](https://github
 | XL4005 buck converter | Makes 5 V for the servos and electronics |
 | Spidertronic board, Rev E | Filters and shares out the 5 V supply, and holds an ATmega32A |
 
-The full pin and power tables are in the [wiring guide](docs/wiring.md).
+The full pin and power tables are in the [wiring guide](docs/wiring.md). The body is an [editable Fusion model](hardware/cad/spidertronic.f3d), with an [STL of the whole robot](hardware/cad/spidertronic-assembly.stl) for quick viewing.
 
 ### The circuit board
 
@@ -172,7 +172,7 @@ g++ -std=c++17 firmware/tests/motion_test.cpp -o motion_test && ./motion_test
 - **The stop button is software.** It can't cut power if the controller or its wiring fails. The power switch can.
 - **It walks blind.** There are no distance, tilt or battery sensors.
 - **Calibration is per robot.** Repeat it after changing a servo or moving a horn.
-- **The 3D file is the whole assembly.** Separate print-ready parts aren't included yet.
+- **There are no print-ready parts yet.** Export each one from the Fusion file.
 
 ## Credits and license
 
